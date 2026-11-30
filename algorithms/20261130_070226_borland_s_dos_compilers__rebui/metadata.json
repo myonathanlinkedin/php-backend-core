@@ -1,0 +1,12 @@
+{
+  "topic": "Borland s DOS compilers, rebuilt from their own binaries",
+  "language": "PHP",
+  "extension": ".php",
+  "category": "php",
+  "timestamp_utc": "2026-11-30T07:02:26.996810+00:00",
+  "source_file": "main.php",
+  "files": [
+    "core.php",
+    "main.php"
+  ]
+}
