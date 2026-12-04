@@ -1,0 +1,12 @@
+{
+  "topic": "Advances and Open Problems in Federated Learning",
+  "language": "PHP",
+  "extension": ".php",
+  "category": "php",
+  "timestamp_utc": "2026-12-04T21:02:13.986408+00:00",
+  "source_file": "main.php",
+  "files": [
+    "core.php",
+    "main.php"
+  ]
+}
