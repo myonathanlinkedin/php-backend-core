@@ -1,0 +1,12 @@
+{
+  "topic": "Optimal Balanced Separators for Mixed Ball and Sphere Graphs",
+  "language": "PHP",
+  "extension": ".php",
+  "category": "php",
+  "timestamp_utc": "2026-12-05T21:01:19.010570+00:00",
+  "source_file": "main.php",
+  "files": [
+    "core.php",
+    "main.php"
+  ]
+}
