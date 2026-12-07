@@ -1,0 +1,12 @@
+{
+  "topic": "Grouped Multilayer Practical Byzantine Fault Tolerance Algorithm",
+  "language": "PHP",
+  "extension": ".php",
+  "category": "php",
+  "timestamp_utc": "2026-12-07T08:02:26.256798+00:00",
+  "source_file": "main.php",
+  "files": [
+    "core.php",
+    "main.php"
+  ]
+}
