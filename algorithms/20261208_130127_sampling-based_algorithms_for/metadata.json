@@ -1,0 +1,12 @@
+{
+  "topic": "Sampling-based algorithms for optimal motion planning",
+  "language": "PHP",
+  "extension": ".php",
+  "category": "php",
+  "timestamp_utc": "2026-12-08T13:01:27.137030+00:00",
+  "source_file": "main.php",
+  "files": [
+    "core.php",
+    "main.php"
+  ]
+}
