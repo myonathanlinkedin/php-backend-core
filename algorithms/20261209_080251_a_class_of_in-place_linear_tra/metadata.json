@@ -1,0 +1,12 @@
+{
+  "topic": "A Class of In-Place Linear Transformations Possessing the Cache-Oblivious Property",
+  "language": "PHP",
+  "extension": ".php",
+  "category": "php",
+  "timestamp_utc": "2026-12-09T08:02:51.655061+00:00",
+  "source_file": "main.php",
+  "files": [
+    "core.php",
+    "main.php"
+  ]
+}
