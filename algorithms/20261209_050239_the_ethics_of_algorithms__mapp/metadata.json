@@ -1,0 +1,12 @@
+{
+  "topic": "The ethics of algorithms: Mapping the debate",
+  "language": "PHP",
+  "extension": ".php",
+  "category": "php",
+  "timestamp_utc": "2026-12-09T05:02:39.233725+00:00",
+  "source_file": "main.php",
+  "files": [
+    "core.php",
+    "main.php"
+  ]
+}
