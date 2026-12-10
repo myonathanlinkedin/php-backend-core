@@ -1,0 +1,12 @@
+{
+  "topic": "Efficiently computing static single assignment form and the control dependence graph",
+  "language": "PHP",
+  "extension": ".php",
+  "category": "php",
+  "timestamp_utc": "2026-12-10T05:01:27.360594+00:00",
+  "source_file": "main.php",
+  "files": [
+    "core.php",
+    "main.php"
+  ]
+}
