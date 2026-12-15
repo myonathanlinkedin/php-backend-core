@@ -1,0 +1,12 @@
+{
+  "topic": "Parallel Privacy-Preserving Shortest Path Algorithms",
+  "language": "PHP",
+  "extension": ".php",
+  "category": "php",
+  "timestamp_utc": "2026-12-15T21:01:43.555367+00:00",
+  "source_file": "main.php",
+  "files": [
+    "core.php",
+    "main.php"
+  ]
+}
