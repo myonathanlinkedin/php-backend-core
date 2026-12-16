@@ -1,0 +1,12 @@
+{
+  "topic": "SeQL: An Expressive Query Language for Patterns over Sequence Inverted Indexes",
+  "language": "PHP",
+  "extension": ".php",
+  "category": "php",
+  "timestamp_utc": "2026-12-16T13:01:48.726954+00:00",
+  "source_file": "main.php",
+  "files": [
+    "core.php",
+    "main.php"
+  ]
+}
