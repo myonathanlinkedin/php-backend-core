@@ -1,0 +1,12 @@
+{
+  "topic": "Ubiquitous B-Tree",
+  "language": "PHP",
+  "extension": ".php",
+  "category": "php",
+  "timestamp_utc": "2026-12-16T01:01:21.805440+00:00",
+  "source_file": "main.php",
+  "files": [
+    "core.php",
+    "main.php"
+  ]
+}
