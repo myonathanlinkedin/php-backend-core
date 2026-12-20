@@ -1,0 +1,13 @@
+{
+  "topic": "Quantum approximate optimization of non-planar graph problems on a planar superconducting",
+  "language": "PHP",
+  "extension": ".php",
+  "category": "php",
+  "timestamp_utc": "2026-12-20T11:02:56.556795+00:00",
+  "source_file": "main.php",
+  "files": [
+    "types.php",
+    "engine.php",
+    "main.php"
+  ]
+}
