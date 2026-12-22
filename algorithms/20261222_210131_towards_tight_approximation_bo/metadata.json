@@ -1,0 +1,12 @@
+{
+  "topic": "Towards tight approximation bounds for graph diameter and eccentricities",
+  "language": "PHP",
+  "extension": ".php",
+  "category": "php",
+  "timestamp_utc": "2026-12-22T21:01:31.262308+00:00",
+  "source_file": "main.php",
+  "files": [
+    "core.php",
+    "main.php"
+  ]
+}
