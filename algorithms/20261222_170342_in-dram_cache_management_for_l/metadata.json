@@ -1,0 +1,13 @@
+{
+  "topic": "In-DRAM Cache Management for Low Latency and Low Power 3D-Stacked DRAMs",
+  "language": "PHP",
+  "extension": ".php",
+  "category": "php",
+  "timestamp_utc": "2026-12-22T17:03:42.936932+00:00",
+  "source_file": "main.php",
+  "files": [
+    "types.php",
+    "engine.php",
+    "main.php"
+  ]
+}
