@@ -1,0 +1,12 @@
+{
+  "topic": "Knowledge Graphs",
+  "language": "PHP",
+  "extension": ".php",
+  "category": "php",
+  "timestamp_utc": "2026-12-23T01:01:33.373999+00:00",
+  "source_file": "main.php",
+  "files": [
+    "core.php",
+    "main.php"
+  ]
+}
